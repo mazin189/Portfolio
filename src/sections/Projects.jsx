@@ -60,6 +60,7 @@ const projects = [
       "Socket.IO",
       "GitHub Actions",
     ],
+    link: "https://nest-ecommerce.duckdns.org/api/docs",
     github: "https://github.com/mazin189/nest-ecommerce",
   },
   {
