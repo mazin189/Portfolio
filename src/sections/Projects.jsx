@@ -11,6 +11,7 @@ import bankImg from "../assets/bankImg.png";
 import eCommerceDashboardImg from "../assets/ecom-dashboard.png";
 import realEstateImg from "../assets/next-estate.png";
 import schoolImg from "../assets/school..png";
+import nestEcommerceImg from "../assets/nest-ecommerce.png";
 
 const projects = [
   {
@@ -24,18 +25,6 @@ const projects = [
       admin: "https://adminbank-three.vercel.app/register",
     },
     github: "https://github.com/mazin189/fullstack-bank",
-  },
-  {
-    title: "E-Commerce Admin Dashboard",
-    description:
-      "Collaborated with a team to develop a responsive e-commerce platform featuring product browsing, filtering, shopping cart, wishlist, order management, and secure authentication. Integrated RESTful APIs using Axios and built a comprehensive admin dashboard for managing products, users, carts, orders, and store settings.",
-    image: eCommerceDashboardImg,
-    tags: ["React", "Context API", "Tailwind", "API Integration"],
-    liveLinks: {
-      frontend: "https://e-commerce-store-ruddy.vercel.app/",
-      admin: "https://ecommerce-admin-dashboard-chi-amber.vercel.app/",
-    },
-    github: "https://github.com/mazin189/E-Commerce-Store-Admin-Dashboard",
   },
   {
     title: "AI-Powered School Management API",
@@ -54,6 +43,41 @@ const projects = [
       "REST API",
     ],
     github: "https://github.com/mazin189/ai-powered-school-management-api",
+  },
+  {
+    title: "E-Commerce Backend API",
+    description:
+      "A production-ready e-commerce backend API built with NestJS, TypeScript, and PostgreSQL. Features secure authentication, role-based access control, product and inventory management, shopping carts, order processing, Stripe payment integration, coupon management, Redis caching, background job processing with BullMQ, and real-time notifications using Socket.IO. Designed with database transactions, race condition handling, and payment idempotency to ensure data consistency and reliability. Deployed using Docker, Nginx, and AWS with CI/CD pipelines.",
+    image: nestEcommerceImg,
+    tags: [
+      "NestJS",
+      "TypeScript",
+      "PostgreSQL",
+      "Prisma",
+      "Redis",
+      "BullMQ",
+      "Stripe",
+      "Socket.IO",
+      "JWT",
+      "Docker",
+      "AWS",
+      "Nginx",
+      "GitHub Actions",
+      "REST API",
+    ],
+    github: "https://github.com/mazin189/nest-ecommerce",
+  },
+  {
+    title: "E-Commerce Admin Dashboard",
+    description:
+      "Collaborated with a team to develop a responsive e-commerce platform featuring product browsing, filtering, shopping cart, wishlist, order management, and secure authentication. Integrated RESTful APIs using Axios and built a comprehensive admin dashboard for managing products, users, carts, orders, and store settings.",
+    image: eCommerceDashboardImg,
+    tags: ["React", "Context API", "Tailwind", "API Integration"],
+    liveLinks: {
+      frontend: "https://e-commerce-store-ruddy.vercel.app/",
+      admin: "https://ecommerce-admin-dashboard-chi-amber.vercel.app/",
+    },
+    github: "https://github.com/mazin189/E-Commerce-Store-Admin-Dashboard",
   },
   {
     title: "Real Estate Marketplace",
@@ -198,7 +222,7 @@ export default function Projects() {
                     >
                       <ArrowUpRight className="w-5 h-5" />
                     </a>
-                  ): null}
+                  ) : null}
 
                   <a
                     target="_blank"
@@ -221,11 +245,11 @@ export default function Projects() {
                       <button onClick={() => setSelectedProject(project)}>
                         <ArrowUpRight className="w-5 h-5 cursor-pointer text-muted-foreground group-hover:text-primary" />
                       </button>
-                    ) :  project.link ? (
+                    ) : project.link ? (
                       <a href={project.link} target="_blank">
                         <ArrowUpRight className="w-5 h-5 cursor-pointer text-muted-foreground group-hover:text-primary" />
                       </a>
-                    ): null}
+                    ) : null}
                     <a href={project.github} target="_blank">
                       <FaGithub className="w-5 h-5 cursor-pointer block md:hidden text-muted-foreground group-hover:text-primary" />
                     </a>
