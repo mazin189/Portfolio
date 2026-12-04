@@ -47,7 +47,7 @@ const projects = [
   {
     title: "E-Commerce Backend API",
     description:
-      "A production-ready e-commerce backend API built with NestJS, TypeScript, and PostgreSQL. Features secure authentication, role-based access control, product and inventory management, shopping carts, order processing, Stripe payment integration, coupon management, Redis caching, background job processing with BullMQ, and real-time notifications using Socket.IO. Designed with database transactions, race condition handling, and payment idempotency to ensure data consistency and reliability. Deployed using Docker, Nginx, and AWS with CI/CD pipelines.",
+      "A production-ready e-commerce backend API built with NestJS. Features secure authentication, RBAC, product and inventory management, shopping carts, order processing, Stripe payment integration, coupon management, Redis caching, background job processing with BullMQ, and real-time notifications using Socket.IO. Designed with database transactions, race condition handling, and payment idempotency to ensure data consistency and reliability. Deployed using Docker, Nginx, AWS and CI/CD",
     image: nestEcommerceImg,
     tags: [
       "NestJS",
@@ -60,7 +60,7 @@ const projects = [
       "Socket.IO",
       "GitHub Actions",
     ],
-    link: "https://nest-ecommerce.duckdns.org/api/docs",
+    link: "http://nest-ecommerce.duckdns.org/api/docs",
     github: "https://github.com/mazin189/nest-ecommerce",
   },
   {
