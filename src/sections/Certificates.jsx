@@ -4,9 +4,11 @@ import backendImg from "../assets/back-sef.jpg";
 import frontendImg from "../assets/front-sef.jpg";
 import frontAfaaq from "../assets/front-afaaq.jpg";
 import machineLearningImg from "../assets/nti-ml.jpg";
-import nodejsHumaVolve from "../assets/Nodejs-certification.png"
-import frontTraining from "../assets/front-training.jpg"
-import reactTraining from "../assets/React_Training.jpg"
+import nodejsHumaVolve from "../assets/Nodejs-certification.png";
+import frontTraining from "../assets/front-training.jpg";
+import reactTraining from "../assets/React_Training.jpg";
+import backendMastery from "../assets/backendmasteryy.jpg";
+import dotNetBackend from "../assets/netBackend.jpg";
 
 const certifications = [
   {
@@ -27,18 +29,25 @@ const certifications = [
   },
   {
     avatar: nodejsHumaVolve,
-    desc: "Nodejs Huma volve training"
+    desc: "Nodejs Huma volve training",
   },
   {
     avatar: frontTraining,
-    desc: "Frontend sef academy training"
+    desc: "Frontend sef academy training",
   },
-   {
+  {
     avatar: reactTraining,
-    desc: "React training Huma Volve"
-  }
+    desc: "React training Huma Volve",
+  },
+  {
+    avatar: backendMastery,
+    desc: "Backend mastery training",
+  },
+  {
+    avatar: dotNetBackend,
+    desc: ".Net backend training",
+  },
 ];
-
 
 export default function Testimonials() {
   const [activeIdx, setActiveIdx] = useState(0);
